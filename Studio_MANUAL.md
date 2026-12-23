@@ -1,4 +1,4 @@
-# Das schmutzige Erbe Studio: user manual
+# Das schmutzige Erbe Studio: User Manual
 
 The Studio (`erbe2_studio.py`) is the companion tool for translating *Das schmutzige Erbe* and editing its pictures.
 It has two tabs:
