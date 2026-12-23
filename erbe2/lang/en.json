@@ -1,0 +1,2063 @@
+{
+ "city.bank.alle_deine_versuche_bleiben": {
+  "kind": "text",
+  "de": "Alle Deine Versuche bleiben erfolglos.",
+  "en": "All your efforts are in vain.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:464"
+ },
+ "city.bank.das_ist_ein_stark": {
+  "kind": "text",
+  "de": "Das ist ein stark umweltbelastender Kopierer.",
+  "en": "That copier is very harmful to the environment.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:437"
+ },
+ "city.bank.das_ist_ein_umweltschonender": {
+  "kind": "text",
+  "de": "Das ist ein umweltschonender Kopierer.",
+  "en": "That's an environmentally friendly copier.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:440"
+ },
+ "city.bank.das_papier_besteht_zu": {
+  "kind": "text",
+  "de": "Das Papier besteht zu 100 Prozent aus Altpapier.",
+  "en": "The paper is 100 percent recycled.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:450"
+ },
+ "city.bank.das_papier_ist_weiss": {
+  "kind": "text",
+  "de": "Das Papier ist weiss und chlorfrei gebleicht.",
+  "en": "The paper is white and chlorine-free bleached.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:446"
+ },
+ "city.bank.der_kopierer_ist_betriebsbereit": {
+  "kind": "text",
+  "de": "Der Kopierer ist betriebsbereit.",
+  "en": "The copier is ready to use.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:439"
+ },
+ "city.bank.der_schalter_ist_zur": {
+  "kind": "text",
+  "de": "Der Schalter ist zur Zeit nicht besetzt.",
+  "en": "There's nobody at the counter right now.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:442"
+ },
+ "city.bank.du_siehst_einen_stapel": {
+  "kind": "text",
+  "de": "Du siehst einen Stapel Kopierpapier.",
+  "en": "You see a stack of copy paper.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:481"
+ },
+ "city.bank.ich_weiss_auch_nicht": {
+  "kind": "text",
+  "de": "Ich weiss auch nicht, wo der zweite Schlüssel ist.",
+  "en": "I don't know where the second key is as well.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:444"
+ },
+ "city.bank.in_dem_fach_findest": {
+  "kind": "text",
+  "de": "In dem Fach findest Du ein Dokument.",
+  "en": "You find a document in the box.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:462"
+ },
+ "city.battery_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nBatterien sind die teuerste Art der Stromversorgung.\nBesser sind Akkus, da diese mehrere hundert Mal auf-\ngeladen werden können. Wenn allerdings Batterien, dann\nsolche ohne Schwermetalle (insbesondere Quecksilber).\nUnbrauchbar gewordene Akkus UND Batterien sind Sonder-\n---\nmüll. Sie gehören entweder zum Händler zurück oder in\ndie Sondermüllsammlung.",
+  "en": "The Federal Environment Agency advises:\nBatteries are the most expensive form of power. Rechargeable batteries are better, because they can be recharged several hundred times. If you do use batteries, choose ones without heavy metals (especially mercury). Worn-out rechargeables AND batteries are hazardous waste. Take them back to the shop or to a hazardous waste collection point.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:583"
+ },
+ "city.bicycle_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nFahrräder sind ideale Verkehrsmittel, besonders wenn\nkürzere Wege bewältigt werden sollen. Ausgestattet mit\nFahrradtasche oder Einkaufskorb sind sie sogar kleine\nTransporter. Ausserdem belebt tägliches Pedaltreten\nnicht nur den eigenen Körper sondern auch die Umwelt -\n---\ndie bekommt nämlich keine Schadstoffe oder Lärm ab.",
+  "en": "The Federal Environment Agency advises:\nBicycles are an ideal way to get around, especially over short distances. Equipped with panniers or a basket they even become little vans. In addition, daily pedalling benefits not only your own health but also the environment, which is spared the noise and pollutants.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:308"
+ },
+ "city.car_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nUmweltfreundliche Kraftfahrzeuge gibt es nicht: Jedes\nKraftfahrzeug verursacht Abgase, Lärm und Abfälle,\nverbraucht Rohstoffe und ist eine potentielle Gefahr\nfür Leib und Leben anderer Verkehrsteilnehmer. Wenn\nes trotzdem ein Auto sein soll, dann nur eins mit\n---\n3-Wege-Katalysator nach US-Norm, geringem Benzin-\nverbrauch (um die 6 Liter/100km) und geringen\nGeräuschwerten. Noch besser ist jedoch ein Fahrrad.",
+  "en": "The Federal Environment Agency advises:\nThere is no such thing as an eco-friendly motor vehicle: every one produces exhaust fumes, noise and waste, uses up raw materials and endangers the life and limb of other road users. If you really must get a car, make sure it has a US-standard 3-way catalytic converter, low fuel consumption (around 6 litres/100 km) and low noise levels. A bicycle is better still.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:319"
+ },
+ "city.car_dealership.das_ist_eigentlich_nur": {
+  "kind": "text",
+  "de": "Das ist eigentlich nur Dekoration, aber na gut.",
+  "en": "That's actually just decoration, but whatever.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:348"
+ },
+ "city.car_dealership.die_anstrengende_art_der": {
+  "kind": "text",
+  "de": "Die anstrengende Art der Fortbewegung.",
+  "en": "The strenuous way of getting around.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:372"
+ },
+ "city.car_dealership.guten_tag_mein_herr": {
+  "kind": "text",
+  "de": "Guten Tag, mein Herr. Was kann ich für Sie tun? ",
+  "en": "Good day, sir. What can I do for you?",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:382"
+ },
+ "city.car_dealership.mit_3_wege_katalysator": {
+  "kind": "text",
+  "de": "Mit 3-Wege-Katalysator.",
+  "en": "It has a 3-way catalytic converter.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:385"
+ },
+ "city.car_dealership.mit_ihnen_kann_man": {
+  "kind": "text",
+  "de": "Mit Ihnen kann man ja doch keine Geschäfte machen.",
+  "en": "There's just no doing business with you.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:379"
+ },
+ "city.car_dealership.wow": {
+  "kind": "text",
+  "de": "Wow!",
+  "en": "Wow!",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:374"
+ },
+ "city.city_center.bitte_30_pfennig_einwerfen": {
+  "kind": "text",
+  "de": "Bitte 30 Pfennig einwerfen.",
+  "en": "Please insert 30 pfennigs.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:71"
+ },
+ "city.city_center.deine_einkaeufe_hast_du": {
+  "kind": "text",
+  "de": "Deine Einkäufe hast du schon erledigt.",
+  "en": "You've already done your shopping.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:38"
+ },
+ "city.city_center.den_laden_sollte_ich": {
+  "kind": "text",
+  "de": "Den Laden sollte ich mir näher ansehen.",
+  "en": "I should take a closer look at that shop.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:59"
+ },
+ "city.city_center.der_party_service_liefert": {
+  "kind": "text",
+  "de": "Der Party-Service liefert frei Haus - 4023943",
+  "en": "The party service delivers to your door - 4023943",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:30"
+ },
+ "city.city_center.drinnen_ist_nicht_viel": {
+  "kind": "text",
+  "de": "Drinnen ist nicht viel los.",
+  "en": "Not much going on in there.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:34"
+ },
+ "city.city_center.du_solltest_einen_anderen": {
+  "kind": "text",
+  "de": "Du solltest einen anderen Weg versuchen.",
+  "en": "You should try another way.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:70"
+ },
+ "city.city_center.ein_oeffentlicher_muenzfernsprecher": {
+  "kind": "text",
+  "de": "Ein öffentlicher Münzfernsprecher.",
+  "en": "A public payphone.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:68"
+ },
+ "city.city_center.haste_mal_eine_mark": {
+  "kind": "text",
+  "de": "Haste mal eine Mark?  Bin Student.",
+  "en": "Got a Mark to spare? I'm a student.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:75"
+ },
+ "city.city_center.so_sicher_wie_die": {
+  "kind": "text",
+  "de": "So sicher wie die Bank von England.",
+  "en": "As safe as the Bank of England.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:46"
+ },
+ "city.disposable_products_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nEinwegverpackungen wie auch Einwegprodukte sollte man\nmeiden, da diese Artikel unnötig unseren Müllberg\nvergrössern, wichtige Rohstoffe verschwenden und die\nUmwelt belasten.",
+  "en": "The Federal Environment Agency advises:\nAvoid disposable packaging and disposable products: they needlessly increase our waste volume, deplete valuable resources, and pollute the environment.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:140"
+ },
+ "city.disposable_tableware_options.0": {
+  "kind": "text",
+  "de": "..damit spare ich mir das lästige Abwaschen",
+  "en": "...that saves me the tiresome washing-up",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:125"
+ },
+ "city.disposable_tableware_options.1": {
+  "kind": "text",
+  "de": "..ich nehme wohl besser normales Mehrweggeschirr",
+  "en": "...I'd better take normal reusable tableware",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:126"
+ },
+ "city.flight_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nFlugzeuge verbrauchen auf kurzen Strecken im Vergleich\nzu anderen Verkehrsmitteln übermässig viel Energie.\nAusserdem belasten Flugzeuge mit ihrem Lärm bei Start\nund Landung die Anwohner der Flughäfen und tragen mit\nihren Abgasen zur Umweltzerstörung bei. Auf Inlands-\n---\nstrecken benutzt man deshalb besser die Eisenbahn.",
+  "en": "The Federal Environment Agency advises:\nOn short routes, aircrafts consume much more energy than other means of transport. Their noise at take-off and landing also harasses people living near airports, and their fumes pollute the environment. The railway is a far better alternative for domestic journeys.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:497"
+ },
+ "city.fresh_food_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nFrische Lebensmittel vom Marktstand oder der Kauf-\nmannstheke schmecken in der Regel besser als\nabgepackte oder konservierte Ware. Ausserdem entfällt\nhier das aufwendige, teuere und umweltbelastende\nVerpackungsmaterial.",
+  "en": "The Federal Environment Agency advises:\nFresh food from a market stall or a shop counter usually tastes better than packaged or preserved goods. And it also includes none of the elaborate, expensive and polluting packaging.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:147"
+ },
+ "city.fresh_produce_options.0": {
+  "kind": "text",
+  "de": "Ich hätte gerne etwas von diesem eingeschweissten Obst",
+  "en": "I'd like some of this shrink-wrapped fruit",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:127"
+ },
+ "city.fresh_produce_options.1": {
+  "kind": "text",
+  "de": "Geben Sie mir bitte ein paar von den losen Birnen",
+  "en": "Please give me a few of the loose pears",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:128"
+ },
+ "city.fresh_produce_options.2": {
+  "kind": "text",
+  "de": "Konservendosen genügen mir völlig",
+  "en": "Tinned food is quite enough for me",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:129"
+ },
+ "city.frog_leg_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nFroschschenkel gehören an Frösche und nicht auf den\nTeller. Diese sogenannte Delikatesse hat meist eine\nbesonders grausame Geschichte: Bei lebendigem Leib\nwerden den Fröschen die Beine herausgerissen.\nDie Tiere verenden qualvoll.\n---\nDer massenhafte Froschfang stört ausserdem das öko-\nlogische Gleichgewicht in den betroffenen Gegenden\nAsiens. Auch andere sogenannte Delikatessen wie zum\nBeispiel Gänse-Stopfleber oder Schildkrötensuppe sind\nnicht die richtige Speise für Umwelt- und Naturschützer.",
+  "en": "The Federal Environment Agency advises:\nFrog legs belong on frogs, not on a plate. This so-called delicacy usually has a particularly cruel story behind it: the legs are torn off while the animals are still alive and thus die in agony.\n---\nMoreover, the massive catching of frogs disrupts the ecological balance in the affected regions of Asia. Other so-called delicacies such as foie gras or turtle soup, are likewise unsuitable meals for those who care about nature and the environment.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:155"
+ },
+ "city.frog_leg_options.0": {
+  "kind": "text",
+  "de": "Eine echte Delikatesse",
+  "en": "A real delicacy",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:132"
+ },
+ "city.frog_leg_options.1": {
+  "kind": "text",
+  "de": "Darauf können wir sehr gut verzichten",
+  "en": "We can do very well without those",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:132"
+ },
+ "city.meat_and_cheese_options.0": {
+  "kind": "text",
+  "de": "Nein, ich möchte lieber diese abgepackte Wurst",
+  "en": "No, I'd rather have the pre-packed sausage",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:130"
+ },
+ "city.meat_and_cheese_options.1": {
+  "kind": "text",
+  "de": "Gut, dann geben Sie mir etwas von diesem frischen Käse",
+  "en": "Fine, then give me some of this fresh cheese",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:131"
+ },
+ "city.music_options.0": {
+  "kind": "text",
+  "de": "einen Cassettenspieler mit Akkus und Ladegerät oder",
+  "en": "a cassette player with rechargeables and a charger, or",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:581"
+ },
+ "city.music_options.1": {
+  "kind": "text",
+  "de": "ein Radio mit ganz langlebigen Cadmium-Batterien",
+  "en": "a radio with long-life cadmium batteries",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:582"
+ },
+ "city.purchase_options.0": {
+  "kind": "text",
+  "de": "Ich möchte den roten Sportwagen kaufen",
+  "en": "I'd like to buy the red sports car",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:305"
+ },
+ "city.purchase_options.1": {
+  "kind": "text",
+  "de": "Ich habe mich für diesen Kleinwagen entschieden",
+  "en": "I've decided on the small car",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:306"
+ },
+ "city.purchase_options.2": {
+  "kind": "text",
+  "de": "Ich hätte gern dieses umweltfreundliche Fahrrad",
+  "en": "I'd like this eco-friendly bicycle",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:307"
+ },
+ "city.recycled_paper_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nAls wirklich umweltschonend kann nur ein Papier\naus 100 Prozent Altpapier bezeichnet werden.\nMan erkennt es an seiner leicht grauen Farbe.\nEin solches Papier eignet sich fast für jeden Zweck:\nAls Kopierpapier, für Schulhefte, für Spiralblöcke,\n---\nfür Zettelkästen, als Druckpapier... Wer ganz sicher\ngehen will, achtet auf Produkte mit dem Umweltzeichen,\ndem blauen Umweltengel.\nDie Bezeichnung 'chlorfrei gebleichtes Papier' besagt\nwenig über die Umweltfreundlichkeit des Papiers, da die\nmeisten Papiere heute ohne Chlor gebleicht werden, aber\n---\nauch solche Papiere die Umwelt durch hohen Energie-\nund Holzverbrauch und die Verschmutzung\nder Gewässer belasten.",
+  "en": "The Federal Environment Agency advises:\nOnly paper made of 100 percent paper pulp can be called truly environmentally friendly. You can tell it by its slightly grey colour. Such paper suits almost any purpose: copy paper, exercise books, spiral pads, index cards, printing paper...\n---\nTo be quite sure, look for products with the eco-label, the Blue Angel. The description \"chlorine-free bleached paper\" says little about how eco-friendly a paper is: most paper is bleached without chlorine nowadays, yet it still harms the environment through high energy and wood consumption, as well as water pollution.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:394"
+ },
+ "city.reusable_bag_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nDie Einkaufstasche, das -Netz, der Korb oder für den\ngrösseren Einkauf die praktische Faltkiste sorgen dafür,\ndass man keinen unnötigen Verpackungsabfall nach Hause\nschleppen muss.",
+  "en": "The Federal Environment Agency advises:\nA shopping bag, a string bag, a basket or, for bigger shopping trips, a handy folding crate mean you don't have to lug unnecessary packaging waste home.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:133"
+ },
+ "city.shopping_bag_options.0": {
+  "kind": "text",
+  "de": "Eine preiswerte Plastiktüte dürfte wohl ausreichen.",
+  "en": "A cheap plastic bag should do the job.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:123"
+ },
+ "city.shopping_bag_options.1": {
+  "kind": "text",
+  "de": "Ich nehme lieber die umweltfreundliche Mehrwegtasche.",
+  "en": "I'd rather take the eco-friendly reusable bag.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:124"
+ },
+ "city.supermarket.bitte_erst_eine_tragetasche": {
+  "kind": "text",
+  "de": "Bitte erst eine Tragetasche nehmen.",
+  "en": "Please take a shopping bag first.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:275"
+ },
+ "city.supermarket.bitte_erst_eine_tragetasche_2": {
+  "kind": "text",
+  "de": "Bitte erst eine Tragetasche nehmen.",
+  "en": "Please take a shopping bag first.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:268"
+ },
+ "city.supermarket.du_bekommst_dafuer_keinen": {
+  "kind": "text",
+  "de": "Du bekommst dafür keinen Mengenrabatt.",
+  "en": "You won't get a bulk discount for that.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:278"
+ },
+ "city.supermarket.du_bekommst_dafuer_keinen_2": {
+  "kind": "text",
+  "de": "Du bekommst dafür keinen Mengenrabatt.",
+  "en": "You won't get a bulk discount for that.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:241"
+ },
+ "city.supermarket.froschschenkel_gibt_es_heute": {
+  "kind": "text",
+  "de": "Froschschenkel gibt es heute im Sonderangebot.",
+  "en": "Frog legs are on special offer today.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:271"
+ },
+ "city.supermarket.hast_du_auch_bestimmt": {
+  "kind": "text",
+  "de": "Hast Du auch bestimmt nichts vergessen? ",
+  "en": "Are you sure you haven't forgotten anything?",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:295"
+ },
+ "city.supermarket.hmmm": {
+  "kind": "text",
+  "de": "Hmmm.",
+  "en": "Hmmm.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:244"
+ },
+ "city.supermarket.hmmm_einweg_campinggeschirr": {
+  "kind": "text",
+  "de": "Hmmm. Einweg-Campinggeschirr...",
+  "en": "Hmmm. Disposable camping tableware...",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:253"
+ },
+ "city.supermarket.ladendiebstahl_lohnt_sich_nicht": {
+  "kind": "text",
+  "de": "Ladendiebstahl lohnt sich nicht!",
+  "en": "Shoplifting doesn't pay!",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:296"
+ },
+ "city.supermarket.wir_haben_heute_frische": {
+  "kind": "text",
+  "de": "Wir haben heute frische Ware hereinbekommen.",
+  "en": "We've had fresh goods delivered today.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:263"
+ },
+ "city.supermarket.womit_kann_ich_ihnen": {
+  "kind": "text",
+  "de": "Womit kann ich Ihnen dienen? ",
+  "en": "How can I help you?",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:258"
+ },
+ "city.ticket_options.0": {
+  "kind": "text",
+  "de": "Geben Sie mir bitte ein Bahnticket nach Dödenstedt",
+  "en": "A train ticket to Dödenstedt, please",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:495"
+ },
+ "city.ticket_options.1": {
+  "kind": "text",
+  "de": "Ich nehme das nächste Flugzeug Richtung Dödenstedt",
+  "en": "I'll take the next plane to Dödenstedt",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:496"
+ },
+ "city.train_station.aha_ein_zombie": {
+  "kind": "text",
+  "de": "Aha. Ein Zombie.",
+  "en": "Aha. A zombie.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:625"
+ },
+ "city.train_station.der_beste_sound_in": {
+  "kind": "text",
+  "de": "Der beste Sound in dieser Stadt!",
+  "en": "The best sound in town!",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:635"
+ },
+ "city.train_station.der_zug_faehrt_in": {
+  "kind": "text",
+  "de": "Der Zug fährt in wenigen Minuten.",
+  "en": "The train leaves in a few minutes.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:642"
+ },
+ "city.train_station.die_achtlose_tat_eines": {
+  "kind": "text",
+  "de": "Die achtlose Tat eines Umweltsünders.",
+  "en": "The careless act of an eco-sinner.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:637"
+ },
+ "city.train_station.du_siehst_massenhaft_hamburger": {
+  "kind": "text",
+  "de": "Du siehst massenhaft Hamburger-Verpackungen.",
+  "en": "You see piles of hamburger wrappers.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:633"
+ },
+ "city.train_station.ein_gewoehnlicher_bundesbahn_schaffn": {
+  "kind": "text",
+  "de": "Ein gewöhnlicher Bundesbahn-Schaffner.",
+  "en": "An ordinary German Railway conductor.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:621"
+ },
+ "city.train_station.hier_bitte": {
+  "kind": "text",
+  "de": "Hier, bitte.",
+  "en": "Here you are.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:611"
+ },
+ "city.train_station.ihre_fahrkarte_bitte": {
+  "kind": "text",
+  "de": "Ihre Fahrkarte bitte!",
+  "en": "Your ticket, please!",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:623"
+ },
+ "city.train_station.moechtest_du": {
+  "kind": "text",
+  "de": "Möchtest Du.....",
+  "en": "Would you like.....",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:631"
+ },
+ "city.train_station.tschub_tchubidudei_dum_dudeldidei": {
+  "kind": "text",
+  "de": "Tschub....tchubidudei...dum....dudeldidei....",
+  "en": "Choob....choobidudei...doom....dudeldidei....",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:628"
+ },
+ "city.transit_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nNoch umweltfreundlicher geht es mit öffentlichen\nVerkehrsmitteln.\nAm besten und billigsten mit der Umweltkarte.",
+  "en": "The Federal Environment Agency advises:\nPublic transport is even more environmentally friendly. The best and most affordable way is having an eco travel pass.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:14"
+ },
+ "city.travel_agency.guten_tag_mein_herr": {
+  "kind": "text",
+  "de": "Guten Tag mein Herr. Was wünschen Sie? ",
+  "en": "Good day, sir. What would you like?",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:561"
+ },
+ "city.travel_agency.heute_abend_bin_ich": {
+  "kind": "text",
+  "de": "Heute Abend bin ich leider schon verabredet.",
+  "en": "I'm afraid I already have a date tonight.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:558"
+ },
+ "city.travel_agency.hmmm_mit_reinhold_messner": {
+  "kind": "text",
+  "de": "Hmmm. Mit Reinhold Messner auf den Spuren des Yeti.",
+  "en": "Hmmm. On the trail of the yeti with Reinhold Messner.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:565"
+ },
+ "city.travel_agency.ich_wuensche_ihnen_eine": {
+  "kind": "text",
+  "de": "Ich wünsche Ihnen eine gute Reise.",
+  "en": "Have a good journey.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:545"
+ },
+ "city.travel_agency.wow_eine_kreuzfahrt_ins": {
+  "kind": "text",
+  "de": "Wow! Eine Kreuzfahrt ins Bermuda-Dreieck",
+  "en": "Wow! A cruise to the Bermuda Triangle",
+  "where": "erbe2\\gameplay\\scenes\\actions\\city.py:563"
+ },
+ "home.apartment.du_findest_ein_fleckenentfernungsmit": {
+  "kind": "text",
+  "de": "Du findest ein Fleckenentfernungsmittel.",
+  "en": "You find a stain remover.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\home.py:141"
+ },
+ "home.apartment.du_findest_ein_hausmittel": {
+  "kind": "text",
+  "de": "Du findest ein Hausmittel.",
+  "en": "You find a home remedy.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\home.py:143"
+ },
+ "home.apartment.du_findest_eine_energiesparlampe": {
+  "kind": "text",
+  "de": "Du findest eine Energiesparlampe.",
+  "en": "You find an energy-saving bulb.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\home.py:133"
+ },
+ "home.apartment.du_findest_eine_gluehlampe": {
+  "kind": "text",
+  "de": "Du findest eine Glühlampe.",
+  "en": "You find a light bulb.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\home.py:131"
+ },
+ "home.bathroom.die_gluehbirne_ist_kaputt": {
+  "kind": "text",
+  "de": "Die Glühbirne ist kaputt.",
+  "en": "The light bulb is broken.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\home.py:175"
+ },
+ "home.bathroom.jetzt_fuehlst_du_dich": {
+  "kind": "text",
+  "de": "Jetzt fühlst Du Dich wie neugeboren.",
+  "en": "Now you feel completely refreshed.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\home.py:172"
+ },
+ "home.bathroom.nichts_passiert": {
+  "kind": "text",
+  "de": "Nichts passiert.",
+  "en": "Nothing happens.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\home.py:188"
+ },
+ "home.house_exterior.alle_deine_versuche_bleiben": {
+  "kind": "text",
+  "de": "Alle Deine Versuche bleiben erfolglos.",
+  "en": "All your efforts are in vain.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\home.py:44"
+ },
+ "home.house_exterior.unter_dem_zwerg_findest": {
+  "kind": "text",
+  "de": "Unter dem Zwerg findest Du einen Hausschlüssel.",
+  "en": "You find a house key under the gnome.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\home.py:54"
+ },
+ "home.reconciliation_lines": {
+  "kind": "block",
+  "de": "Wieder einmal konntest Du das Herz von Lolita\nerobern.\n\nBeim Abendessen erfährst Du, dass Dein Onkel eine\nFreundin hatte, die in einem Haus in den Bergen wohnt.\n\nVielleicht kann sie Dir weiterhelfen.",
+  "en": "Once again, you managed to win Lolita's heart.\n\nOver dinner, you find out that your uncle had a girlfriend who lives in a house in the mountains.\n\nPerhaps she can help you out.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\home.py:9"
+ },
+ "home.water_saving_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nDuschen spart gegenüber einem Vollbad etwa 100 Liter\nTrinkwasser! Wer ein Übriges zum Wassersparen tun will,\nstattet seine Dusche mit einem Sparduschkopf und evtl.\neinem Duschunterbrecher aus (ein Knopfdruck stoppt den\nWasserfluss - Die Wassertemperatur bleibt weitgehend\n---\nerhalten).",
+  "en": "The Federal Environment Agency advises:\nA shower saves about 100 litres of drinking water compared with a full bath! If you want to save even more, fit your shower with a water-saving shower head and perhaps a shower stop button (one press stops the flow - the water temperature stays much the same).",
+  "where": "erbe2\\gameplay\\scenes\\actions\\home.py:17"
+ },
+ "inv.bicycle_courier_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nDie umweltschonende Alternative bei der Blitz-Zustellung\nvon Briefen und anderen Kleinsendungen sind in der Stadt\ndie Fahrradkuriere. Umweltfreundlich überwinden die\njeden Stau und sind dabei oft noch schneller als die\nmotorisierte Konkurrenz.",
+  "en": "The Federal Environment Agency advises:\nIn town, bicycle couriers are the eco-friendly alternative for express delivery of letters and small parcels. They get past every traffic jam without polluting the environment and are often even faster than their motorised rivals.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:43"
+ },
+ "inv.bicycle_destinations.0": {
+  "kind": "text",
+  "de": "Reisebüro",
+  "en": "Travel agency",
+  "where": "erbe2\\gameplay\\inventory_actions.py:68"
+ },
+ "inv.bicycle_destinations.1": {
+  "kind": "text",
+  "de": "Bahnhof",
+  "en": "Station",
+  "where": "erbe2\\gameplay\\inventory_actions.py:68"
+ },
+ "inv.bicycle_destinations.2": {
+  "kind": "text",
+  "de": "Passage",
+  "en": "Shopping arcade",
+  "where": "erbe2\\gameplay\\inventory_actions.py:68"
+ },
+ "inv.bicycle_destinations.3": {
+  "kind": "text",
+  "de": "Wohnung",
+  "en": "Apartment",
+  "where": "erbe2\\gameplay\\inventory_actions.py:68"
+ },
+ "inv.bulky_waste_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nDiese Art von Abfall gehört auf den Sperrmüll.",
+  "en": "The Federal Environment Agency advises:\nThis type of waste belongs in bulky waste disposal.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:450"
+ },
+ "inv.construction_document_text": {
+  "kind": "block",
+  "de": "Das scheinen Unterlagen über das letzte Bauprojekt\nDeines Onkels zu sein. Du entscheidest deshalb, den\nBauplatz etwas genauer unter die Lupe zu nehmen.",
+  "en": "These seem to be documents about your uncle's last building project. Therefore, you decide to take a closer look at the construction site.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:330"
+ },
+ "inv.core.bitte_30_pfennig_einwerfen": {
+  "kind": "text",
+  "de": "Bitte 30 Pfennig einwerfen.",
+  "en": "Please insert 30 pfennigs.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:161"
+ },
+ "inv.core.danke_mein_junge_den": {
+  "kind": "text",
+  "de": "Danke, mein Junge. Den Tausender kann ich wechseln.",
+  "en": "Thanks, buddy. I've got change for that grand.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:134"
+ },
+ "inv.core.das_papier_besteht_zu": {
+  "kind": "text",
+  "de": "Das Papier besteht zu 100 Prozent aus Altpapier.",
+  "en": "The paper is 100 percent recycled.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:121"
+ },
+ "inv.core.der_kopierer_ist_betriebsbereit": {
+  "kind": "text",
+  "de": "Der Kopierer ist betriebsbereit.",
+  "en": "The copier is ready to use.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:127"
+ },
+ "inv.core.der_kurierdienst_schnell_und": {
+  "kind": "text",
+  "de": "Der Kurierdienst. Schnell und zuverlässig. 168324",
+  "en": "The courier service. Fast and reliable. 168324",
+  "where": "erbe2\\gameplay\\inventory_actions.py:146"
+ },
+ "inv.core.die_leitung_ist_besetzt": {
+  "kind": "text",
+  "de": "Die Leitung ist besetzt.",
+  "en": "The line is busy.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:163"
+ },
+ "inv.core.du_solltest_dich_erst": {
+  "kind": "text",
+  "de": "Du solltest Dich erst um die Sache mit Lolita kümmern.",
+  "en": "You should sort things out with Lolita first.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:211"
+ },
+ "inv.core.du_solltest_dir_zuerst": {
+  "kind": "text",
+  "de": "Du solltest Dir zuerst eine Fahrkarte besorgen.",
+  "en": "You should get a ticket first.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:215"
+ },
+ "inv.core.eine_bankvollmacht_ueber_3": {
+  "kind": "text",
+  "de": "Eine Bankvollmacht über 3 Millionen DM.",
+  "en": "A bank authorization for 3 million DM.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:100"
+ },
+ "inv.core.erst_papier_einlegen": {
+  "kind": "text",
+  "de": "Erst Papier einlegen.",
+  "en": "Load paper first.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:185"
+ },
+ "inv.core.express_kurier_guten_tag": {
+  "kind": "text",
+  "de": "Express-Kurier, guten Tag. Was können wir für Sie tun? ",
+  "en": "Express Courier, good day. How can we help?",
+  "where": "erbe2\\gameplay\\inventory_actions.py:177"
+ },
+ "inv.core.fuer_dieses_schliessfach_benoetigt": {
+  "kind": "text",
+  "de": "Für dieses Schliessfach benötigt man zwei Schlüssel.",
+  "en": "This safe deposit box requires two keys.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:108"
+ },
+ "inv.core.jede_menge_kohle": {
+  "kind": "text",
+  "de": "Jede Menge Kohle.",
+  "en": "Loads of dough.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:131"
+ },
+ "inv.core.ruf_mal_wieder_an": {
+  "kind": "text",
+  "de": "Ruf mal wieder an. Deine Lolita. 690815",
+  "en": "Give me a call again soon. Yours, Lolita. 690815",
+  "where": "erbe2\\gameplay\\inventory_actions.py:96"
+ },
+ "inv.core.sieht_wie_ein_schliessfachschluessel": {
+  "kind": "text",
+  "de": "Sieht wie ein Schliessfachschlüssel aus.",
+  "en": "Looks like a safe deposit box key.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:106"
+ },
+ "inv.core.tuuuuuuuuut": {
+  "kind": "text",
+  "de": "Tuuuuuuuuut.",
+  "en": "Toooooooooot.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:141"
+ },
+ "inv.core.vielen_dank_hier_sind": {
+  "kind": "text",
+  "de": "Vielen Dank. Hier sind Ihre 3 Millionen DM.",
+  "en": "Thank you. Here are your 3 million DM.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:195"
+ },
+ "inv.core.vielen_dank_ihr_auftrag": {
+  "kind": "text",
+  "de": "Vielen Dank. Ihr Auftrag wird umgehend ausgeführt.",
+  "en": "Thank you. Your order will be carried out at once.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:85"
+ },
+ "inv.core.vielleicht_haette_ich_doch": {
+  "kind": "text",
+  "de": "Vielleicht hätte ich doch den Sportwagen nehmen sollen.",
+  "en": "Maybe I should have taken the sports car after all.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:150"
+ },
+ "inv.core.zu_welchem_ort_moechtest": {
+  "kind": "text",
+  "de": "Zu welchem Ort möchtest Du fahren? ",
+  "en": "Where would you like to ride to?",
+  "where": "erbe2\\gameplay\\inventory_actions.py:206"
+ },
+ "inv.courier_options.0": {
+  "kind": "text",
+  "de": "Blumen mit einem schnellen Autokurier oder",
+  "en": "Send flowers with a fast car courier, or",
+  "where": "erbe2\\gameplay\\inventory_actions.py:66"
+ },
+ "inv.courier_options.1": {
+  "kind": "text",
+  "de": "Fahrradkurier mit einer Einladung zu Lolita schicken",
+  "en": "send a bike courier with an invitation to Lolita",
+  "where": "erbe2\\gameplay\\inventory_actions.py:67"
+ },
+ "inv.drain_cleaner_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nChemische Rohrreiniger kosten Geld, belasten die Ge-\nwässer und sind trotzdem gegen Rohrverstopfungen\nmachtlos. Hier helfen nur mechanische, chemikalienfreie\nRohrreiniger wie Rohrreinigungsspiralen oder Saugglocken.\nWer ganz sicher gehen wil, achtet auf Produkte mit dem\n---\nUmweltzeichen, dem blauen Umweltengel.",
+  "en": "The Federal Environment Agency advises:\nChemical drain cleaners cost money, pollute rivers and lakes and are still powerless against blocked pipes. Only mechanical, chemical-free cleaners such as drain snakes or plungers can help in such cases. To be quite sure, look for products with the eco-label, the Blue Angel.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:335"
+ },
+ "inv.energy_saving_lamp_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nEnergiesparlampen verbrauchen nur einen Bruchteil der\nEnergie normaler Glühbirnen (bis zu 75 Prozent weniger)\nund haben dabei noch eine bis zu zwanzigfach höhere\nLebensdauer. Aber: Verbrauchte Energiesparlampen\ngehören ebenso wie Leuchtstoffröhren nicht in den\n---\nHausmüll, sondern zur Sondermüll-Sammelstelle!",
+  "en": "The Federal Environment Agency advises:\nEnergy-saving lamps use only a fraction of the energy of ordinary light bulbs (up to 75 percent less) and last up to twenty times as long. BUT used energy-saving lamps, like fluorescent tubes, do not belong in household rubbish but at a hazardous waste collection point!",
+  "where": "erbe2\\gameplay\\inventory_actions.py:234"
+ },
+ "inv.hazardous_waste_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nProblemstoffe wie Reste von Pflanzenschutzmitteln,\nLösemitteln (z.B.Pinselreiniger), Lacken,\nFleckenmitteln, Klebstoffen usw. gehören nicht in den\nHausmüll, sondern in die Sondermüllsammlung. Wer die\nPortokosten nicht scheut, kann Restbestände in der\n---\nOriginalpackung auch an den Hersteller zurückschicken.",
+  "en": "The Federal Environment Agency advises:\nProblem substances such as leftover pesticides, solvents (e.g. brush cleaner), paints, stain removers and glues do not belong in household rubbish but in the hazardous waste collection. If you don't mind the postage, you can also send leftovers back to the manufacturer inside their original packaging.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:346"
+ },
+ "inv.household.das_macht_siebzehn_mark": {
+  "kind": "text",
+  "de": "Das macht siebzehn Mark und sechzig. Danke.",
+  "en": "That's seventeen Marks, sixty. Thank you.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:279"
+ },
+ "inv.household.der_teppich_sieht_wieder": {
+  "kind": "text",
+  "de": "Der Teppich sieht wieder wie neu aus.",
+  "en": "The carpet looks as good as new.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:317"
+ },
+ "inv.household.die_tasche_ist_fast": {
+  "kind": "text",
+  "de": "Die Tasche ist fast voll.",
+  "en": "The bag is nearly full.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:269"
+ },
+ "inv.household.die_tasche_ist_leer": {
+  "kind": "text",
+  "de": "Die Tasche ist leer.",
+  "en": "The bag is empty.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:266"
+ },
+ "inv.household.die_tasche_ist_prall": {
+  "kind": "text",
+  "de": "Die Tasche ist prall gefüllt.",
+  "en": "The bag is about to burst.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:270"
+ },
+ "inv.household.die_tasche_ist_zu": {
+  "kind": "text",
+  "de": "Die Tasche ist zu einem Viertel gefüllt.",
+  "en": "The bag is a quarter full.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:267"
+ },
+ "inv.household.die_tasche_ist_zur": {
+  "kind": "text",
+  "de": "Die Tasche ist zur Hälfte gefüllt.",
+  "en": "The bag is half full.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:268"
+ },
+ "inv.household.gut_zum_entfernen_von": {
+  "kind": "text",
+  "de": "Gut zum Entfernen von Flecken geeignet.",
+  "en": "Good for removing stains.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:309"
+ },
+ "inv.household.hast_du_auch_bestimmt": {
+  "kind": "text",
+  "de": "Hast Du auch bestimmt nichts vergessen? ",
+  "en": "Are you sure you haven't forgotten anything?",
+  "where": "erbe2\\gameplay\\inventory_actions.py:276"
+ },
+ "inv.household.perfekt": {
+  "kind": "text",
+  "de": "Perfekt.",
+  "en": "Perfect.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:299"
+ },
+ "inv.lolita_story_lines": {
+  "kind": "block",
+  "de": "Nach einem kurzen Telefongespräch ist klar, dass Lolita\nDir nicht bei Deiner Suche helfen will, da Du Dich schon\nlange nicht mehr bei ihr gemeldet hast.\n\nDu entscheidest Dich daher alles zu tun, um Lolita wieder\nfür Dich zurückzugewinnen.",
+  "en": "After a brief phone call, it's clear that Lolita doesn't want to help with your search, because you haven't been in touch with her for a long time.\n\nYou therefore decide to do everything you can to win Lolita back.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:36"
+ },
+ "inv.recycled_copier_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nEin umweltschonender Kopierer darf nur geringe Mengen\nan Schadstoffen abgeben. Es dürfen keine Einweg-\nKopierpatronen oder -Kartuschen verwendet werden,\ngebrauchte Fotohalbleiter müssen zurückgenommen und\naufgearbeitet werden. Der Kopierer muss leise und\n---\nvoll tauglich für Recyclingpapier sein! Wer ganz\nsicher gehen will, achtet auf Produkte mit dem\nUmweltzeichen, dem blauen Umweltengel.",
+  "en": "The Federal Environment Agency advises:\nAn eco-friendly copier may only emit small amounts of pollutants. Disposable cartridges or canisters must not be used, and used photo-semiconductors must be taken back and refurbished. The copier must be quiet and fully compatible with recycled paper!\n---\nIf you want to be completely sure, look for products with the eco-label, the Blue Angel.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:51"
+ },
+ "inv.refrigerator_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nGebrauchte Kühlschränke enthalten die umweltschädlichen\nFCKW (Fluorchlorkohlenwasserstoffe), die sowohl das\nKlima verändern als auch die Ozonschicht zerstören. Die\nmeisten FCKW stecken übrigens im Isoliermaterial und\nnicht im Kühlaggregat. Gebrauchte Kühlschränke gehören\n---\nzwecks Entsorgung zur Sondermüllsammlung.",
+  "en": "The Federal Environment Agency advises:\nOld fridges contain harmful CFCs (chlorofluorocarbons), which both affect the climate and destroy the ozone layer. Incidentally, most of the CFCs are in the insulation, not in the cooling unit. Old fridges must go to the hazardous waste collection for disposal.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:439"
+ },
+ "inv.stain_removal_advice": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nSpezialmittel zur Fleckenentfernung können giftige\nund umweltschädliche Stoffe enthalten. Deshalb sollte\nman nach Möglichkeit auf umweltverträgliche, bewährte\nHausmittel wie Seifenlauge, Soda, Essig, Zitronensaft\noder Gallseife zurückgreifen.\n---\nEntsprechende Tips gibt es beim Umweltbundesamt.",
+  "en": "The Federal Environment Agency advises:\nSpecial stain removers can contain toxic substances that pollute the environment. So whenever possible, use tried and tested, eco-friendly home remedies such as soapy water, soda, vinegar, lemon juice or oxgall soap.\n---\nThe Relevant advice is available from the Federal Environment Agency.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:245"
+ },
+ "inv.toxic_waste_discovery": {
+  "kind": "block",
+  "de": "Beim intensiven Graben stösst Du auf giftige Abfälle.\n\nDein feiner Onkel hat seine Bauplätze für das krimi-\nnelle Ablagern von Chemieabfällen benutzt. Dir wird\nganz anders bei dem Gedanken an die Folgen.",
+  "en": "While digging, you uncover toxic waste.\n\nYour fine uncle used his building sites to dispose of illegal chemical waste. You feel quite sick at the thought of the consequences.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:324"
+ },
+ "inv.travel_and_repair.da_fliegt_dir_doch": {
+  "kind": "text",
+  "de": "Da fliegt Dir doch glatt das Blech weg!",
+  "en": "That's absolutely mind-blowing!",
+  "where": "erbe2\\gameplay\\inventory_actions.py:391"
+ },
+ "inv.travel_and_repair.damit_waere_die_verstopfung": {
+  "kind": "text",
+  "de": "Damit wäre die Verstopfung beseitigt.",
+  "en": "That clears the blockage.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:404"
+ },
+ "inv.travel_and_repair.die_lange_fahrt_stehe": {
+  "kind": "text",
+  "de": "Die lange Fahrt stehe ich ohne Musik nicht durch.",
+  "en": "I won't stand the long journey without music.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:385"
+ },
+ "inv.travel_and_repair.eine_gute_entscheidung": {
+  "kind": "text",
+  "de": "Eine gute Entscheidung.",
+  "en": "A good decision.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:413"
+ },
+ "inv.travel_and_repair.wasser_marsch": {
+  "kind": "text",
+  "de": "Wasser Marsch!",
+  "en": "Water on!",
+  "where": "erbe2\\gameplay\\inventory_actions.py:423"
+ },
+ "inv.travel_and_repair.zweite_klasse_nach_doedenstedt": {
+  "kind": "text",
+  "de": "Zweite Klasse nach Dödenstedt und zurück.",
+  "en": "Second class to Dödenstedt and back.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:378"
+ },
+ "inv.waste.eine_gute_entscheidung": {
+  "kind": "text",
+  "de": "Eine gute Entscheidung.",
+  "en": "A good decision.",
+  "where": "erbe2\\gameplay\\inventory_actions.py:475"
+ },
+ "item.BankAuthorization": {
+  "kind": "item",
+  "de": "Zertifikat",
+  "en": "Certificate",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.BankAuthorizationCopy": {
+  "kind": "item",
+  "de": "Kopie",
+  "en": "Copy",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.Batteries": {
+  "kind": "item",
+  "de": "Batterien",
+  "en": "Batteries",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.BatteryCharger": {
+  "kind": "item",
+  "de": "Akku-Ladegerät",
+  "en": "Battery charger",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.Bicycle": {
+  "kind": "item",
+  "de": "Fahrrad",
+  "en": "Bicycle",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.CassettePlayer": {
+  "kind": "item",
+  "de": "Cassettenspieler",
+  "en": "Cassette player",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.Change": {
+  "kind": "item",
+  "de": "Kleingeld",
+  "en": "Small change",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.ChemicalDrainCleaner": {
+  "kind": "item",
+  "de": "Rohrreiniger",
+  "en": "Drain cleaner",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.ConstructionDocument": {
+  "kind": "item",
+  "de": "Dokument",
+  "en": "Document",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.CopyPaper": {
+  "kind": "item",
+  "de": "Kopierpapier",
+  "en": "Copy paper",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.CourierNote": {
+  "kind": "item",
+  "de": "abgerissenes Stück Papier",
+  "en": "Torn piece of paper",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.DrainSnake": {
+  "kind": "item",
+  "de": "Rohrreinigungsspirale",
+  "en": "Drain snake",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.Dresser": {
+  "kind": "item",
+  "de": "Kommode",
+  "en": "Dresser",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.EmptyShoppingBag": {
+  "kind": "item",
+  "de": "Einkaufstasche",
+  "en": "Shopping bag",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.EnergySavingBulb": {
+  "kind": "item",
+  "de": "Energiesparlampe",
+  "en": "Energy-saving bulb",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.ExpiredMedicines": {
+  "kind": "item",
+  "de": "Altmedikamente",
+  "en": "Old medicines",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.FullShoppingBag": {
+  "kind": "item",
+  "de": "Einkaufstasche",
+  "en": "Shopping bag",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.HalfFullShoppingBag": {
+  "kind": "item",
+  "de": "Einkaufstasche",
+  "en": "Shopping bag",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.HomeRemedy": {
+  "kind": "item",
+  "de": "Hausmittel",
+  "en": "Home remedy",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.HouseKey": {
+  "kind": "item",
+  "de": "Hausschlüssel",
+  "en": "House key",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.LightBulb": {
+  "kind": "item",
+  "de": "Glühbirne",
+  "en": "Light bulb",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.LockerKey": {
+  "kind": "item",
+  "de": "Schlüssel",
+  "en": "Key",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.LolitaNote": {
+  "kind": "item",
+  "de": "Zettel",
+  "en": "Note",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.Money": {
+  "kind": "item",
+  "de": "Geld",
+  "en": "Money",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.NearlyFullShoppingBag": {
+  "kind": "item",
+  "de": "Einkaufstasche",
+  "en": "Shopping bag",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.PaintRemnants": {
+  "kind": "item",
+  "de": "Farbreste",
+  "en": "Leftover paint",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.Pesticide": {
+  "kind": "item",
+  "de": "Pflanzenschutzmittel",
+  "en": "Pesticide",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.PipeSeal": {
+  "kind": "item",
+  "de": "Dichtung",
+  "en": "Gasket and wrench",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.QuarterFullShoppingBag": {
+  "kind": "item",
+  "de": "Einkaufstasche",
+  "en": "Shopping bag",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.Refrigerator": {
+  "kind": "item",
+  "de": "Kühlschrank",
+  "en": "Fridge",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.Shovel": {
+  "kind": "item",
+  "de": "Schaufel",
+  "en": "Shovel",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.Solvent": {
+  "kind": "item",
+  "de": "Lösungsmittel",
+  "en": "Solvent",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.StainRemover": {
+  "kind": "item",
+  "de": "Fleckenentferner",
+  "en": "Stain remover",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.TrainTicket": {
+  "kind": "item",
+  "de": "Bahnticket",
+  "en": "Train ticket",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.TwoKeys": {
+  "kind": "item",
+  "de": "zwei Schlüssel",
+  "en": "Two keys",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.UsedBatteries": {
+  "kind": "item",
+  "de": "Altbatterien",
+  "en": "Used batteries",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "item.WashingMachine": {
+  "kind": "item",
+  "de": "Waschmaschine",
+  "en": "Washing machine",
+  "where": "erbe2/gameplay/state.py"
+ },
+ "menu.bar.all_files": {
+  "kind": "text",
+  "de": "Alle Dateien",
+  "en": "All files",
+  "where": "erbe2\\game.py:60"
+ },
+ "menu.bar.aspect": {
+  "kind": "text",
+  "de": "Seitenverhältnis 4:3",
+  "en": "Aspect ratio 4:3",
+  "where": "erbe2\\game.py:47"
+ },
+ "menu.bar.confirm_restart": {
+  "kind": "text",
+  "de": "Ein neues Spiel starten? Das laufende Spiel geht verloren, wenn Sie es nicht gespeichert haben.",
+  "en": "Start a new game? The current game will be lost unless you have saved it.",
+  "where": "erbe2\\game.py:55"
+ },
+ "menu.bar.easy": {
+  "kind": "text",
+  "de": "Einfache Steuerung (Ein-Klick-Aktionen)",
+  "en": "Easy controls (one-click actions)",
+  "where": "erbe2\\game.py:42"
+ },
+ "menu.bar.effects": {
+  "kind": "text",
+  "de": "Soundeffekte",
+  "en": "Sound effects",
+  "where": "erbe2\\game.py:50"
+ },
+ "menu.bar.file_type": {
+  "kind": "text",
+  "de": "Spielstände von Das schmutzige Erbe",
+  "en": "Das schmutzige Erbe saved games",
+  "where": "erbe2\\game.py:59"
+ },
+ "menu.bar.fullscreen": {
+  "kind": "text",
+  "de": "Vollbild",
+  "en": "Fullscreen",
+  "where": "erbe2\\game.py:46"
+ },
+ "menu.bar.game": {
+  "kind": "text",
+  "de": "Spiel",
+  "en": "Game",
+  "where": "erbe2\\game.py:37"
+ },
+ "menu.bar.graphics": {
+  "kind": "text",
+  "de": "Grafik",
+  "en": "Graphics",
+  "where": "erbe2\\game.py:45"
+ },
+ "menu.bar.hints": {
+  "kind": "text",
+  "de": "Hotspot-Hinweise",
+  "en": "Hotspot hints",
+  "where": "erbe2\\game.py:41"
+ },
+ "menu.bar.language": {
+  "kind": "text",
+  "de": "Sprache",
+  "en": "Language",
+  "where": "erbe2\\game.py:51"
+ },
+ "menu.bar.load": {
+  "kind": "text",
+  "de": "Laden...",
+  "en": "Load...",
+  "where": "erbe2\\game.py:39"
+ },
+ "menu.bar.load_error": {
+  "kind": "text",
+  "de": "Diese Datei ist kein gültiger Spielstand:",
+  "en": "This file is not a valid saved game:",
+  "where": "erbe2\\game.py:61"
+ },
+ "menu.bar.load_title": {
+  "kind": "text",
+  "de": "Spiel laden",
+  "en": "Load game",
+  "where": "erbe2\\game.py:57"
+ },
+ "menu.bar.music": {
+  "kind": "text",
+  "de": "Musik",
+  "en": "Music",
+  "where": "erbe2\\game.py:49"
+ },
+ "menu.bar.quit": {
+  "kind": "text",
+  "de": "Beenden",
+  "en": "Quit",
+  "where": "erbe2\\game.py:44"
+ },
+ "menu.bar.restart": {
+  "kind": "text",
+  "de": "Neustart",
+  "en": "Restart",
+  "where": "erbe2\\game.py:38"
+ },
+ "menu.bar.save": {
+  "kind": "text",
+  "de": "Speichern...",
+  "en": "Save...",
+  "where": "erbe2\\game.py:40"
+ },
+ "menu.bar.save_error": {
+  "kind": "text",
+  "de": "Der Spielstand konnte nicht gespeichert werden:",
+  "en": "The game could not be saved:",
+  "where": "erbe2\\game.py:62"
+ },
+ "menu.bar.save_title": {
+  "kind": "text",
+  "de": "Spiel speichern",
+  "en": "Save game",
+  "where": "erbe2\\game.py:58"
+ },
+ "menu.bar.skip_intro": {
+  "kind": "text",
+  "de": "Intro überspringen",
+  "en": "Skip intro",
+  "where": "erbe2\\game.py:43"
+ },
+ "menu.bar.sound": {
+  "kind": "text",
+  "de": "Ton",
+  "en": "Sound",
+  "where": "erbe2\\game.py:48"
+ },
+ "menu.bar.speed": {
+  "kind": "text",
+  "de": "Geschwindigkeit",
+  "en": "Speed",
+  "where": "erbe2\\game.py:52"
+ },
+ "menu.bar.speed_original": {
+  "kind": "text",
+  "de": "(Original)",
+  "en": "(Original)",
+  "where": "erbe2\\game.py:53"
+ },
+ "menu.heading": {
+  "kind": "text",
+  "de": "Bitte wählen Sie:",
+  "en": "Please choose:",
+  "where": "erbe2\\gameplay\\menu.py:140"
+ },
+ "menu.load_failed": {
+  "kind": "text",
+  "de": "Kein gültiger Spielstand vorhanden.",
+  "en": "There is no valid saved game.",
+  "where": "erbe2\\gameplay\\menu.py:115"
+ },
+ "menu.main.0": {
+  "kind": "text",
+  "de": "aktuellen Spielstand speichern",
+  "en": "Save the current game",
+  "where": "erbe2\\gameplay\\menu.py:116"
+ },
+ "menu.main.1": {
+  "kind": "text",
+  "de": "gesicherten Spielstand laden",
+  "en": "Load the saved game",
+  "where": "erbe2\\gameplay\\menu.py:116"
+ },
+ "menu.main.2": {
+  "kind": "text",
+  "de": "Spiel fortsetzen",
+  "en": "Continue playing",
+  "where": "erbe2\\gameplay\\menu.py:117"
+ },
+ "menu.main.3": {
+  "kind": "text",
+  "de": "Spiel beenden",
+  "en": "Quit the game",
+  "where": "erbe2\\gameplay\\menu.py:117"
+ },
+ "menu.quit.0": {
+  "kind": "text",
+  "de": "Ja",
+  "en": "Yes",
+  "where": "erbe2\\gameplay\\menu.py:118"
+ },
+ "menu.quit.1": {
+  "kind": "text",
+  "de": "Nein",
+  "en": "No",
+  "where": "erbe2\\gameplay\\menu.py:118"
+ },
+ "menu.quit_heading": {
+  "kind": "text",
+  "de": "Sind Sie Sicher?",
+  "en": "Are you sure?",
+  "where": "erbe2\\gameplay\\menu.py:159"
+ },
+ "menu.save_failed": {
+  "kind": "text",
+  "de": "Spielstand konnte nicht gespeichert werden.",
+  "en": "The game could not be saved.",
+  "where": "erbe2\\gameplay\\menu.py:114"
+ },
+ "message.insufficient_funds": {
+  "kind": "text",
+  "de": "Ohne Moos nix los!",
+  "en": "No money, no honey!",
+  "where": "erbe2\\gameplay\\interaction.py:28"
+ },
+ "message.invalid_action": {
+  "kind": "text",
+  "de": "Das geht an dieser Stelle nicht.",
+  "en": "That won't work.",
+  "where": "erbe2\\gameplay\\interaction.py:25"
+ },
+ "message.loading": {
+  "kind": "text",
+  "de": "Bitte warten - Programm wird geladen",
+  "en": "Please wait - Game loading...",
+  "where": "erbe2\\presentation.py:232"
+ },
+ "message.nothing_special": {
+  "kind": "text",
+  "de": "Du siehst nichts Besonderes.",
+  "en": "You see nothing special.",
+  "where": "erbe2\\gameplay\\interaction.py:26"
+ },
+ "message.ok": {
+  "kind": "text",
+  "de": "Ok.",
+  "en": "OK.",
+  "where": "erbe2\\gameplay\\interface.py:26"
+ },
+ "message.success": {
+  "kind": "text",
+  "de": "Bingo!",
+  "en": "Bingo!",
+  "where": "erbe2\\gameplay\\interaction.py:27"
+ },
+ "notary.page_one": {
+  "kind": "block",
+  "de": "Herzlichen Glückwunsch Herr van Bruch.\n\nNachdem Sie alle im Testament Ihres Onkels aufgeführten\nBedingungen erfüllt haben, darf ich Ihnen nun das Erbe\nüberreichen.\n\n(linke Maustaste drücken)",
+  "en": "Congratulations, Mr. van Bruch.\n\nAfter fulfilling all the conditions in your uncle's will, I may now hand over the inheritance to you.\n\n(press the left mouse button)",
+  "where": "erbe2\\presentation.py:126"
+ },
+ "notary.page_two": {
+  "kind": "block",
+  "de": "Sie erhalten eine Bankvollmacht über 3 Millionen DM\nund einen Schlüssel für ein Schliessfach.\n\nDoch nun muss ich mich leider von Ihnen verabschieden.\n\nAuf Wiedersehen.",
+  "en": "You are to receive a bank authorization for 3 million DM and a key to a safe deposit box.\n\nWell, I'm afraid we have to say goodbye now.\n\nGoodbye.",
+  "where": "erbe2\\presentation.py:131"
+ },
+ "object.ApartmentObject.BathroomDoor": {
+  "kind": "object",
+  "de": "Tür",
+  "en": "Door",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.ApartmentObject.CleaningCabinet": {
+  "kind": "object",
+  "de": "Schrank",
+  "en": "Cupboard",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.ApartmentObject.FrontDoor": {
+  "kind": "object",
+  "de": "Tür",
+  "en": "Door",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.ApartmentObject.LampCabinet": {
+  "kind": "object",
+  "de": "Schrank",
+  "en": "Cupboard",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.ApartmentObject.Stain": {
+  "kind": "object",
+  "de": "Fleck",
+  "en": "Stain",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.AuntLivingRoomObject.Aunt": {
+  "kind": "object",
+  "de": "Tante",
+  "en": "Aunt",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.AuntLivingRoomObject.BathroomDoor": {
+  "kind": "object",
+  "de": "Tür",
+  "en": "Door",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.AuntLivingRoomObject.ExteriorDoor": {
+  "kind": "object",
+  "de": "Tür",
+  "en": "Door",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.AuntLivingRoomObject.Television": {
+  "kind": "object",
+  "de": "Fernseher",
+  "en": "Television",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.AuntsBathroomObject.Door": {
+  "kind": "object",
+  "de": "Tür",
+  "en": "Door",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.AuntsBathroomObject.DrainCleaner": {
+  "kind": "object",
+  "de": "Rohrreiniger",
+  "en": "Drain cleaner",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.AuntsBathroomObject.Faucet": {
+  "kind": "object",
+  "de": "Wasserhahn",
+  "en": "Faucet",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.AuntsBathroomObject.PlumbingCabinet": {
+  "kind": "object",
+  "de": "Schrank",
+  "en": "Cupboard",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.AuntsBathroomObject.Toilet": {
+  "kind": "object",
+  "de": "Toilette",
+  "en": "Toilet",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BackyardObject.Path": {
+  "kind": "object",
+  "de": "Weg",
+  "en": "Path",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BackyardObject.ShedGate": {
+  "kind": "object",
+  "de": "Schuppentor",
+  "en": "Shed door",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BackyardObject.Shovel": {
+  "kind": "object",
+  "de": "Schaufel",
+  "en": "Shovel",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BackyardObject.Stairs": {
+  "kind": "object",
+  "de": "Treppe",
+  "en": "Stairs",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BackyardObject.TrashCan": {
+  "kind": "object",
+  "de": "Mülltonne",
+  "en": "Waste bin",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BankObject.BleachedCopyPaper": {
+  "kind": "object",
+  "de": "Kopierpapier",
+  "en": "Copy paper",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BankObject.CabinetA": {
+  "kind": "object",
+  "de": "Schrank",
+  "en": "Cabinet",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BankObject.CabinetB": {
+  "kind": "object",
+  "de": "Schrank",
+  "en": "Cabinet",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BankObject.CashMachine": {
+  "kind": "object",
+  "de": "Bank-o-mat",
+  "en": "Bank-o-mat",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BankObject.Clerk": {
+  "kind": "object",
+  "de": "Bankangestellte",
+  "en": "Bank clerk",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BankObject.Counter": {
+  "kind": "object",
+  "de": "Schalter",
+  "en": "Counter",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BankObject.EcoFriendlyCopier": {
+  "kind": "object",
+  "de": "Kopierer",
+  "en": "Copier",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BankObject.Exit": {
+  "kind": "object",
+  "de": "Ausgang",
+  "en": "Exit",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BankObject.Locker": {
+  "kind": "object",
+  "de": "Schliessfach",
+  "en": "Safe deposit box",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BankObject.PollutingCopier": {
+  "kind": "object",
+  "de": "Kopierer",
+  "en": "Copier",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BankObject.RecycledCopyPaper": {
+  "kind": "object",
+  "de": "Kopierpapier",
+  "en": "Copy paper",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BathroomObject.Bathtub": {
+  "kind": "object",
+  "de": "Badewanne",
+  "en": "Bathtub",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BathroomObject.Door": {
+  "kind": "object",
+  "de": "Tür",
+  "en": "Door",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BathroomObject.Lamp": {
+  "kind": "object",
+  "de": "Lampe",
+  "en": "Lamp",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BathroomObject.LightSwitch": {
+  "kind": "object",
+  "de": "Lichtschalter",
+  "en": "Light switch",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.BathroomObject.Shower": {
+  "kind": "object",
+  "de": "Dusche",
+  "en": "Shower",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CarDealershipObject.Bicycle": {
+  "kind": "object",
+  "de": "Fahrrad",
+  "en": "Bicycle",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CarDealershipObject.CompactCar": {
+  "kind": "object",
+  "de": "Kleinwagen",
+  "en": "Small car",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CarDealershipObject.Exit": {
+  "kind": "object",
+  "de": "Ausgang",
+  "en": "Exit",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CarDealershipObject.Salesman": {
+  "kind": "object",
+  "de": "Verkäufer",
+  "en": "Salesman",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CarDealershipObject.SportsCar": {
+  "kind": "object",
+  "de": "Sportwagen",
+  "en": "Sports car",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CityCenterObject.BankEntrance": {
+  "kind": "object",
+  "de": "Eingang",
+  "en": "Entrance",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CityCenterObject.Beggar": {
+  "kind": "object",
+  "de": "Bettler",
+  "en": "Beggar",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CityCenterObject.CarDealershipEntrance": {
+  "kind": "object",
+  "de": "Eingang",
+  "en": "Entrance",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CityCenterObject.PartyServicePoster": {
+  "kind": "object",
+  "de": "Plakat",
+  "en": "Poster",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CityCenterObject.PublicTelephone": {
+  "kind": "object",
+  "de": "Telefon",
+  "en": "Telephone",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CityCenterObject.Subway": {
+  "kind": "object",
+  "de": "U-Bahn",
+  "en": "Subway",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CityCenterObject.SupermarketEntrance": {
+  "kind": "object",
+  "de": "Eingang",
+  "en": "Entrance",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.CityCenterObject.Taxi": {
+  "kind": "object",
+  "de": "Taxi",
+  "en": "Taxi",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.ConstructionSiteObject.Activist": {
+  "kind": "object",
+  "de": "Typ",
+  "en": "Guy",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.ConstructionSiteObject.Building": {
+  "kind": "object",
+  "de": "Gebäude",
+  "en": "Building",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.ConstructionSiteObject.Playground": {
+  "kind": "object",
+  "de": "Spielplatz",
+  "en": "Playground",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.ConstructionSiteObject.Tree": {
+  "kind": "object",
+  "de": "Baum",
+  "en": "Tree",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.HouseExteriorObject.FrontDoor": {
+  "kind": "object",
+  "de": "Haustür",
+  "en": "Front door",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.HouseExteriorObject.GardenGnome": {
+  "kind": "object",
+  "de": "Gartenzwerg",
+  "en": "Garden gnome",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.HouseExteriorObject.Subway": {
+  "kind": "object",
+  "de": "U-Bahn",
+  "en": "Subway",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.RuralDisposalObject.BulkyWastePile": {
+  "kind": "object",
+  "de": "Haufen",
+  "en": "Pile",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.RuralDisposalObject.CityTrain": {
+  "kind": "object",
+  "de": "Eingang",
+  "en": "Entrance",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.RuralDisposalObject.HayWagon": {
+  "kind": "object",
+  "de": "Heuwagen",
+  "en": "Hay cart",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.RuralDisposalObject.HazardousWasteContainer": {
+  "kind": "object",
+  "de": "Container",
+  "en": "Container",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.RuralDisposalObject.Taxi": {
+  "kind": "object",
+  "de": "Taxi",
+  "en": "Taxi",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.SupermarketObject.Cashier": {
+  "kind": "object",
+  "de": "Kassiererin",
+  "en": "Cashier",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.SupermarketObject.Delicacies": {
+  "kind": "object",
+  "de": "Delikatessen",
+  "en": "Delicacies",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.SupermarketObject.DisposableCans": {
+  "kind": "object",
+  "de": "Einwegdosen",
+  "en": "Disposable cans",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.SupermarketObject.Exit": {
+  "kind": "object",
+  "de": "Ausgang",
+  "en": "Exit",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.SupermarketObject.MeatAndCheese": {
+  "kind": "object",
+  "de": "Wurst und Käse",
+  "en": "Cheese and meat",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.SupermarketObject.Produce": {
+  "kind": "object",
+  "de": "Obst",
+  "en": "Groceries",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.SupermarketObject.ReusableBottles": {
+  "kind": "object",
+  "de": "Mehrwegflaschen",
+  "en": "Reusable bottles",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.SupermarketObject.ShoppingBag": {
+  "kind": "object",
+  "de": "Einkaufstasche",
+  "en": "Shopping bag",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.SupermarketObject.Tableware": {
+  "kind": "object",
+  "de": "Geschirr",
+  "en": "Tableware",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TrainStationObject.Conductor": {
+  "kind": "object",
+  "de": "Schaffner",
+  "en": "Conductor",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TrainStationObject.Exit": {
+  "kind": "object",
+  "de": "Ausgang",
+  "en": "Exit",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TrainStationObject.MusicSeller": {
+  "kind": "object",
+  "de": "Verkäufer",
+  "en": "Salesman",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TrainStationObject.MusicShop": {
+  "kind": "object",
+  "de": "Supersound",
+  "en": "Supersound",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TrainStationObject.SodaCan": {
+  "kind": "object",
+  "de": "Coladose",
+  "en": "Cola can",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TrainStationObject.Timetable": {
+  "kind": "object",
+  "de": "Fahrplan",
+  "en": "Timetable",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TrainStationObject.TrashBin": {
+  "kind": "object",
+  "de": "Müllkorb",
+  "en": "Trash can",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TravelAgencyExteriorObject.Entrance": {
+  "kind": "object",
+  "de": "Eingang",
+  "en": "Entrance",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TravelAgencyExteriorObject.FashionStore": {
+  "kind": "object",
+  "de": "Modegeschäft",
+  "en": "Fashion shop",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TravelAgencyExteriorObject.Street": {
+  "kind": "object",
+  "de": "Strasse",
+  "en": "Street",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TravelAgencyObject.Clerk": {
+  "kind": "object",
+  "de": "Verkäuferin",
+  "en": "Saleswoman",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TravelAgencyObject.CruiseOffers": {
+  "kind": "object",
+  "de": "Ständer",
+  "en": "Brochure stand",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TravelAgencyObject.Exit": {
+  "kind": "object",
+  "de": "Ausgang",
+  "en": "Exit",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.TravelAgencyObject.ExpeditionOffers": {
+  "kind": "object",
+  "de": "Regal",
+  "en": "Shelf",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.WasteStorageObject.Door": {
+  "kind": "object",
+  "de": "Tür",
+  "en": "Door",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.WasteStorageObject.Dresser": {
+  "kind": "object",
+  "de": "Kommode",
+  "en": "Dresser",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.WasteStorageObject.ExpiredMedicines": {
+  "kind": "object",
+  "de": "Altmedikamente",
+  "en": "Old medicines",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.WasteStorageObject.PaintRemnants": {
+  "kind": "object",
+  "de": "Farbreste",
+  "en": "Leftover paint",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.WasteStorageObject.Pesticide": {
+  "kind": "object",
+  "de": "Pflanzenschutzmittel",
+  "en": "Pesticide",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.WasteStorageObject.Refrigerator": {
+  "kind": "object",
+  "de": "Kühlschrank",
+  "en": "Fridge",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "object.WasteStorageObject.WashingMachine": {
+  "kind": "object",
+  "de": "Waschmaschine",
+  "en": "Washing machine",
+  "where": "erbe2/gameplay/scenes/catalog.py"
+ },
+ "rural.aunt_living_room.also_gut_hier_ist": {
+  "kind": "text",
+  "de": "Also gut, hier ist der Schlüssel. Nun verschwinde.",
+  "en": "All right, here is the key. Now get lost.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:140"
+ },
+ "rural.aunt_living_room.beweise_mir_dass_du": {
+  "kind": "text",
+  "de": "Beweise mir, dass Du der Neffe von Bruno bist!",
+  "en": "Prove to me that you are Bruno's nephew!",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:136"
+ },
+ "rural.aunt_living_room.in_der_glotze_laeuft": {
+  "kind": "text",
+  "de": "In der Glotze läuft gerade Werbung.",
+  "en": "The box is showing commercials right now.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:124"
+ },
+ "rural.aunt_living_room.jetzt_nicht_nach_der": {
+  "kind": "text",
+  "de": "Jetzt nicht. Nach der Werbung kommt Columbo.",
+  "en": "Not now. Columbo is on right after the commercials.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:138"
+ },
+ "rural.aunt_living_room.mein_haus_benoetigt_dringend": {
+  "kind": "text",
+  "de": "Mein Haus benötigt dringend etwas Pflege!",
+  "en": "My house desperately needs some maintenance!",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:146"
+ },
+ "rural.aunts_bathroom.der_wasserhahn_tropft": {
+  "kind": "text",
+  "de": "Der Wasserhahn tropft!",
+  "en": "The faucet is dripping!",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:158"
+ },
+ "rural.aunts_bathroom.die_toilette_ist_verstopft": {
+  "kind": "text",
+  "de": "Die Toilette ist verstopft!",
+  "en": "The toilet is clogged!",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:167"
+ },
+ "rural.aunts_bathroom.du_findest_eine_dichtung": {
+  "kind": "text",
+  "de": "Du findest eine Dichtung mit Schraubenschlüssel.",
+  "en": "You find a gasket and a wrench.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:196"
+ },
+ "rural.aunts_bathroom.du_findest_eine_rohrreinigungsspiral": {
+  "kind": "text",
+  "de": "Du findest eine Rohrreinigungsspirale.",
+  "en": "You find a drain snake.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:198"
+ },
+ "rural.construction_site.dieser_baum_sieht_sehr": {
+  "kind": "text",
+  "de": "Dieser Baum sieht sehr krank aus.",
+  "en": "This tree looks very sick.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:270"
+ },
+ "rural.construction_site.hallo": {
+  "kind": "text",
+  "de": "Hallo.",
+  "en": "Hello.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:265"
+ },
+ "rural.construction_site.was_der_hier_nur": {
+  "kind": "text",
+  "de": "Was der hier nur will? ",
+  "en": "I wonder what he wants here?",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:262"
+ },
+ "rural.construction_site.weit_und_breit_keine": {
+  "kind": "text",
+  "de": "Weit und breit keine Kinder zu sehen.",
+  "en": "Not a child in sight.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:260"
+ },
+ "rural.ending_text": {
+  "kind": "block",
+  "de": "Der freundliche junge Mann entpuppt sich als Ver-\ntreter einer Umweltorganisation, die schon lange\nDeinem Onkel auf den Fersen war. Nach einem langen\nGespräch mit dem jungen Mann entschliesst Du Dich,\nDein gesamtes Erbe dieser Organisation zu übertragen.\nDie Umweltorganisation verpflichtet sich dafür, die\n---\nvon Deinem Onkel verursachten Schäden soweit wie\nmöglich zu beheben.\n\nLolita liest von Deiner Entscheidung in der Zeitung\nund findet Dich grossartig.",
+  "en": "The friendly young man turns out to be a representative of an environmental organisation that has long been on your uncle's trail. After a long conversation with him, you decide to donate your entire inheritance to his organization. \n---\nIn return, the organization commits to repairing the damage caused by your uncle as much as possible.\n\nLolita reads about your decision in the newspaper and thinks you're wonderful.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:16"
+ },
+ "rural.greener_transport_hint": {
+  "kind": "block",
+  "de": "Das Umweltbundesamt meint:\nVielleicht solltest Du Dich erst einmal nach einem\numweltfreundlicheren Verkehrsmittel umsehen.",
+  "en": "The Federal Environment Agency advises:\nPerhaps you should look around for a greener means of transport first.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:10"
+ },
+ "rural.rural_disposal.dies_ist_ein_sondermuell": {
+  "kind": "text",
+  "de": "Dies ist ein Sondermüll-Container.",
+  "en": "This is a hazardous waste container.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:55"
+ },
+ "rural.rural_disposal.dies_ist_eine_sperrmuellsammlung": {
+  "kind": "text",
+  "de": "Dies ist eine Sperrmüllsammlung.",
+  "en": "This is a bulky waste collection.",
+  "where": "erbe2\\gameplay\\scenes\\actions\\rural.py:53"
+ },
+ "verb.close": {
+  "kind": "text",
+  "de": "Schliesse",
+  "en": "Close",
+  "where": "erbe2\\gameplay\\interaction.py:45"
+ },
+ "verb.examine": {
+  "kind": "text",
+  "de": "Untersuche",
+  "en": "Examine",
+  "where": "erbe2\\gameplay\\interaction.py:44"
+ },
+ "verb.give": {
+  "kind": "text",
+  "de": "Gib",
+  "en": "Give",
+  "where": "erbe2\\gameplay\\interaction.py:46"
+ },
+ "verb.goto": {
+  "kind": "text",
+  "de": "Gehe zu",
+  "en": "Walk to",
+  "where": "erbe2\\gameplay\\interaction.py:44"
+ },
+ "verb.join_give": {
+  "kind": "text",
+  "de": " zu ",
+  "en": " to ",
+  "where": "erbe2\\gameplay\\interaction.py:48"
+ },
+ "verb.join_other": {
+  "kind": "text",
+  "de": " mit ",
+  "en": " with ",
+  "where": "erbe2\\gameplay\\interaction.py:49"
+ },
+ "verb.menu": {
+  "kind": "text",
+  "de": "Menu",
+  "en": "Menu",
+  "where": "erbe2\\gameplay\\interaction.py:46"
+ },
+ "verb.open": {
+  "kind": "text",
+  "de": "Öffne",
+  "en": "Open",
+  "where": "erbe2\\gameplay\\interaction.py:45"
+ },
+ "verb.take": {
+  "kind": "text",
+  "de": "Nimm",
+  "en": "Take",
+  "where": "erbe2\\gameplay\\interaction.py:46"
+ },
+ "verb.talk": {
+  "kind": "text",
+  "de": "Rede mit",
+  "en": "Talk to",
+  "where": "erbe2\\gameplay\\interaction.py:45"
+ },
+ "verb.use": {
+  "kind": "text",
+  "de": "Benutze",
+  "en": "Use",
+  "where": "erbe2\\gameplay\\interaction.py:44"
+ },
+ "window.title": {
+  "kind": "text",
+  "de": "Das schmutzige Erbe",
+  "en": "The Dirty Inheritance",
+  "where": "erbe2\\game.py:36"
+ },
+ "_about": "Translations for Das schmutzige Erbe. Fill in the 'en' fields. Keep 'de' as it is: the tool uses it to notice when the German original changes. Multi-line texts (kind 'block') are wrapped automatically: a line break starts a new line, a blank line adds a small gap, a line '---' starts a new page. Remove 'review'/'de_previous' after checking an entry flagged for review. Run: python -m erbe2.i18n_tool update en / check en",
+ "_obsolete": {
+  "menu.bar.confirm_load": {
+   "kind": "text",
+   "de": "Einen Spielstand laden? Das laufende Spiel geht verloren, wenn Sie es nicht gespeichert haben.",
+   "en": "Load a saved game? The current game will be lost unless you have saved it.",
+   "where": "erbe2/game.py:53"
+  }
+ }
+}
